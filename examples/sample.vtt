@@ -1,0 +1,31 @@
+WEBVTT - sample dialogue for subtitle-fixer
+
+NOTE
+This file is an original sample written for this project.
+Try: python3 subtitle_fixer.py stats examples/sample.vtt
+
+opening
+00:01.000 --> 00:03.500 align:center
+The train leaves in ten minutes, Maya.
+
+00:04.000 --> 00:06.200
+Then we still have time for tea.
+
+00:07.000 --> 00:10.000
+You always say that,
+and we always end up running.
+
+00:11.000 --> 00:13.000
+Not today. I packed last night.
+
+00:14.500 --> 00:17.000
+Wait, did you bring the tickets?
+
+00:18.000 --> 00:20.500
+In my pocket, next to the house keys.
+
+00:01:00.000 --> 00:01:03.000
+One minute in, and the platform is already crowded.
+
+00:01:05.000 --> 00:01:08.000
+Stay close, and mind the yellow line.

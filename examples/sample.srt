@@ -1,0 +1,32 @@
+1
+00:00:01,000 --> 00:00:03,500
+The train leaves in ten minutes, Maya.
+
+2
+00:00:04,000 --> 00:00:06,200
+Then we still have time for tea.
+
+3
+00:00:07,000 --> 00:00:10,000
+You always say that,
+and we always end up running.
+
+4
+00:00:11,000 --> 00:00:13,000
+Not today. I packed last night.
+
+5
+00:00:14,500 --> 00:00:17,000
+Wait, did you bring the tickets?
+
+6
+00:00:18,000 --> 00:00:20,500
+In my pocket, next to the house keys.
+
+7
+00:01:00,000 --> 00:01:03,000
+One minute in, and the platform is already crowded.
+
+8
+00:01:05,000 --> 00:01:08,000
+Stay close, and mind the yellow line.
